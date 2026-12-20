@@ -4,9 +4,6 @@ GO
 SET IDENTITY_INSERT Ticket ON;
 GO
 
-
-
-
 INSERT INTO Ticket (TicketID, BookingID, PassengerID, FlightID, SeatID, FareClassID, TicketNumber, TicketPrice, TicketStatus) VALUES
     (601, 501, 501, 4, 451, 2, 'TK-0501-0501-00601', 240.0, 'Checked-in'),
     (602, 502, 502, 7, 165, 1, 'TK-0502-0502-00602', 250.0, 'Confirmed'),
